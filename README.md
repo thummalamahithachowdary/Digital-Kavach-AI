@@ -2,8 +2,11 @@
 
 **One Trusted Identity. Multiple Legitimate Accounts. Safer Digital India.**
 
-Built by **SHELD NETWORK**, Amrita Vishwa Vidyapeetham, Amaravati Campus, for Hack for Social Cause (HSC|AP|00132). This demonstration uses fictional data. The identity and report-review workflows are simulated. Image Analysis shows file-level clues, with deepfake classification reserved for future evaluation.
+Built by **SHELD NETWORK**.
 
+This project aims to promote digital identity security and create a safer digital environment.
+
+This demonstration uses fictional data. Identity and report-review workflows are simulated. Image Analysis shows file-level clues, with deepfake classification reserved for future evaluation.
 ## Run the website
 
 Run the commands from the project root. Use **Python 3.12** and **Node.js 22.12+** with npm.
