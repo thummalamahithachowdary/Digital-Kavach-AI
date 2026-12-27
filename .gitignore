@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+backend/data/
+*.sqlite3
+backend/models/*.joblib
+node_modules/
+.venv/
+frontend/dist/
+*.sqlite3-shm
+*.sqlite3-wal
